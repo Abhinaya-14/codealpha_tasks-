@@ -1,0 +1,8 @@
+{
+  "name": "Simple E-commerce Store",
+  "description": "A basic e-commerce store with product listings, shopping cart, product details, order processing, and user authentication using Express and Firestore.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
